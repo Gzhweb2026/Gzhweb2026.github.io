@@ -1,0 +1,13 @@
+@article{MU202395,
+title = {Memory-event-triggered consensus control for multi-UAV systems against deception attacks},
+journal = {ISA Transactions},
+volume = {139},
+pages = {95-105},
+year = {2023},
+issn = {0019-0578},
+
+author = {Xiufeng Mu and Zhou Gu and Qing Lu},
+
+
+Xiufeng Mu, Zhou Gu, Qing Lu, Memory-event-triggered consensus control for multi-UAV systems against deception attacks,
+ISA Transactions, vol. 139, pp. 95-105, Aug. 2023.

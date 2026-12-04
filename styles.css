@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ece6d9;
+    color: #332d23;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    text-align: left;
+}
+
+.container {
+    width: 100%;
+    max-width: 30cm;
+    background-color: #faf7ef;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(73, 56, 31, 0.1);
+    position: relative;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #fffdf8;
+}
+
+.header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.header .info {
+    line-height: 1.6;
+    flex: 1;
+}
+
+.info h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #49381f;
+}
+
+.info p {
+    margin: 5px 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+a {
+    color: #76562b;
+}
+
+a:hover {
+    color: #4d361a;
+}
+
+.poem-banner {
+    display: block;
+    margin-top: 20px;
+}
+
+.poem-banner .calligraphy {
+    display: block;
+    width: 50%;
+    height: auto;
+    max-height: 96px;
+    margin: 0 auto;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #eee7d8;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.publications-section h3 {
+    color: #755631;
+}
+
+.publications-section i {
+    color: #725735;
+}
+
+.publications-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e0d3b8;
+}
+
+.publications-nav a {
+    font-size: 16pt;
+    text-decoration: none;
+}
+
+.publications-nav a:hover {
+    text-decoration: underline;
+}
